@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100vh;
+    width: 100vw;
+    box-sizing: border-box;
+}
+
+body {
+    border: 3px solid #2bb39a;
+    font-family: 'Montserrat', 'Poppins', 'Nunito', 'Open Sans', sans-serif;
+    font-weight: 700;
+}
+
+#heading {
+    margin-left: 30px;
+}
+
+#upperDiv {
+    background-color: #2bb39a;
+    height: 8%;
+    width: 100%;
+    color: white;
+    align-items: center;
+    display: flex;
+    align-items: center;
+}
+
+#lowerDiv {
+    background-color: white;
+    height: 92%;
+    width: 99.9%;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#leftDiv {
+    height: 96%;
+    width: 30%;
+    padding: 15px;
+    margin-right: 20px;
+}
+
+#midDiv {
+    height: 96%;
+    width: 44%;
+    margin-right: 20px;
+}
+
+#rightDiv {
+    height: 96%;
+    width: 25.9%;
+    padding: 15px;
+    margin-right: 20px;
+}
+
+#Image {
+    height: 350px;
+    width: 370px;
+    box-sizing: border-box;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+#para {
+    height: 30px;
+    width: 328px;
+    margin-left: 40px;
+    margin-top: 15px;
+    background-color: rgb(243, 240, 240);
+    font-weight: lighter;
+    padding: 20px;
+}
+
+table {
+    width: 370px;
+    margin-left: 40px;
+    margin-top: 15px;
+}
+
+.left {
+    text-align: right;
+    color: #2bb39a;
+    padding-right: 10px;
+    padding-bottom: 7px;
+    font-size: 18px;
+}
+
+.right {
+    padding-left: 10px;
+    text-align: left;
+    padding-bottom: 7px;
+    font-size: 18px;
+    font-weight: 250;
+}
+
+#midDivUp {
+    height: 69%;
+    width: 94.5%;
+    padding: 15px;
+}
+
+.midDivHeadings {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #2bb39a;
+}
+
+.midPara {
+     font-size: 18px;
+     font-weight: 250;
+    margin-bottom: 7px;
+    padding-left: 10px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    background-color: #2bb39a;
+    color: white;
+}
+
+#firstPara {
+    width: 70%;
+}
+
+#secPara {
+    width: 45%;
+}
+
+#thirdPara {
+    width: 55%;
+}
+
+#fourthPara {
+    width: 45%;
+    margin-bottom: 10px;
+}
+
+.midpara1 {
+    margin-bottom: 7px;
+     font-weight: 250;
+}
+
+#midDivDown {
+    background-color: rgb(243, 240, 240);
+    height: 28.9%;
+    width: 100%;
+}
+
+#midDivDownHeading {
+    padding-left: 10px;
+    padding-top: 10px;
+    margin-bottom: 5px;
+    color: #2bb39a;
+}
+
+#midDivDownPara1 {
+    padding-left: 20px;
+    margin-bottom: 25px;
+     font-weight: 250;
+}
+
+#midDivDownPara2 {
+    padding-left: 20px;
+     font-weight: 250;
+}
+
+.progressBar {
+    display: flex;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+#firstBar1 {
+    height: 22px;
+    width: 42px;
+    background-color: rgb(243, 240, 240);
+}
+
+#firstBar2 {
+    height: 22px;
+    width: 22px;
+    background-color: #2bb39a;
+}
+
+#firstBar3 {
+    height: 22px;
+    width: 255px;
+    background-color: rgb(243, 240, 240);
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+     font-weight: 250;
+}
+
+.detail2 {
+     font-weight: 250;
+    margin-right: 18px;
+}
+
+#secondBar1 {
+    height: 22px;
+    width: 80px;
+    background-color: rgb(243, 240, 240);
+}
+
+#secondBar2 {
+    height: 22px;
+    width: 22px;
+    background-color: #2bb39a;
+}
+
+#secondBar3 {
+    height: 22px;
+    width: 217px;
+    background-color: rgb(243, 240, 240);
+}
+
+#thirdBar1 {
+    height: 22px;
+    width: 80px;
+    background-color: rgb(243, 240, 240);
+}
+
+#thirdBar2 {
+    height: 22px;
+    width: 22px;
+    background-color: #2bb39a;
+}
+
+#thirdBar3 {
+    height: 22px;
+    width: 217px;
+    background-color: rgb(243, 240, 240);
+}
+
+
+#fourthBar1 {
+    height: 22px;
+    width: 35px;
+    background-color: rgb(243, 240, 240);
+}
+
+#fourthBar2 {
+    height: 22px;
+    width: 22px;
+    background-color: #2bb39a;
+}
+
+#fourthBar3 {
+    height: 22px;
+    width: 262px;
+    background-color: rgb(243, 240, 240);
+}
+
+#techBar1 {
+    background-color: #2bb39a;
+    height: 22px;
+    width: 210px;
+}
+
+#techBar2 {
+    background-color: rgb(243, 240, 240);
+    height: 22px;
+    width: 109px;
+}
+
+#secTechBar1 {
+    height: 22px;
+    width: 180px;
+    background-color: #2bb39a;
+}
+
+#secTechBar2 {
+    height: 22px;
+    width: 139px;
+    background-color: rgb(243, 240, 240);
+}
+
+#thirdTechBar1 {
+    height: 22px;
+    width: 235px;
+    background-color: #2bb39a;
+}
+
+#thirdTechBar2 {
+    height: 22px;
+    width: 84px;
+    background-color: rgb(243, 240, 240);
+}
+
+#fourthTechBar1 {
+    height: 22px;
+    width: 319px;
+    background-color: rgb(243, 240, 240);
+}
+
+#image {
+    margin-top: 20px;
+    display: flex;
+    /* flex-wrap: wrap;
+    align-content: center; */
+    width: 250px;
+}
+
+#toyota {
+    height: 45px;
+    width: 60px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    background-position: center;
+}
+
+#samsung {
+    height: 60px;
+    width: 130px;
+    margin-top: 8px;
+    margin-left: 15px;
+}
+
+#dockers {
+    height: 88px;
+    width: 123px;
+    padding-left: 0px;
+    margin-left: 0;
+}
